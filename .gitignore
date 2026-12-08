@@ -1,0 +1,26 @@
+# Maven / NetBeans build output
+target/
+build/
+dist/
+nbproject/private/
+
+# Compiled files and logs
+*.class
+*.log
+
+# Private settings and secrets (never commit these)
+db.properties
+*.env
+config.local.*
+
+# Uploaded or personal data (test data only should be shared)
+uploads/
+licenses/
+profile_pictures/
+*.sql.bak
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+*.iml

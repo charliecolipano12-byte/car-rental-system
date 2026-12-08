@@ -1,0 +1,7 @@
+# Copy this file to db.properties (same folder) and enter your own values.
+# db.properties is ignored by Git and must never be committed.
+# XAMPP default is user root with an empty password.
+# The DB_PASSWORD environment variable, if set, overrides db.password.
+db.url=jdbc:mysql://localhost:3306/carrental_user?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Manila
+db.user=root
+db.password=

@@ -1,0 +1,5 @@
+# Put this file in: src/main/resources/db.properties
+# Do NOT commit it to Git / do NOT share it. Add "db.properties" to .gitignore.
+db.url=jdbc:mysql://localhost:3306/carrental_user?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Manila
+db.user=root
+db.password=
